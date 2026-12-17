@@ -1,6 +1,6 @@
 # BigBangEventos Bingo
 
-Minigame server-side de captura e mineração para Fabric 1.21.1 e Cobblemon 1.8.4. Instale o core deste checkout e o módulo `bigbangeventos-bingo` no servidor. O menu usa `service_v1` quando o BigMinecraftAddons está instalado nas duas pontas. Sem o Addons, abre como inventário vanilla.
+Minigame server-side de captura e mineração para Fabric 1.21.1 e Cobblemon 1.8.4. Instale o core deste checkout e o módulo `bigbangeventos-bingo` no servidor. Com uma versão do BigMinecraftAddons que oferece a API de grade nos dois lados, a cartela abre no celular preservando suas linhas e colunas; passe o cursor sobre uma célula para ler a missão. Versões anteriores continuam usando `service_v1`; sem o Addons, o menu abre como inventário vanilla. A entrada, a saída e a recuperação do inventário continuam sob responsabilidade da arena do Bingo.
 
 ```shell
 ./gradlew --no-daemon :build :modules:bingo:build

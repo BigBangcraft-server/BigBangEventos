@@ -237,15 +237,27 @@ final class BingoModule {
         int size = config.missions().size();
         int width = line ? (int) Math.sqrt(size) : Math.min(5, size);
         long minutes = (current.end() - System.currentTimeMillis() + 59999) / 60000;
-        menu.card(3, won ? Items.NETHER_STAR : Items.CLOCK, won ? "Bingo concluído!" : "Tempo • " + minutes + " min",
-                null, Component.literal(line ? "Feche uma linha, coluna ou diagonal" : "Complete todas as missões"));
+        String status = won ? "Bingo concluído!" : "Tempo • " + minutes + " min";
+        String rule = line ? "Feche uma linha, coluna ou diagonal" : "Complete todas as missões";
+        menu.card(3, won ? Items.NETHER_STAR : Items.CLOCK, status, null, Component.literal(rule));
+        String actionLabel = null;
+        Runnable phoneAction = null;
         if (arena.contains(player)) {
             menu.card(5, Items.OAK_DOOR, "Sair da arena", () -> command(player.createCommandSourceStack(), "sair"),
                     Component.literal("Recuperar inventário original"));
+            actionLabel = "Sair da arena";
+            phoneAction = () -> {
+                if (command(player.createCommandSourceStack(), "sair") == 1) BingoPhone.close(player);
+            };
         } else if (!won) {
             menu.card(5, Items.EMERALD, card == null ? "Entrar no bingo" : "Voltar ao bingo",
                     () -> command(player.createCommandSourceStack(), "entrar"), Component.literal("Kit temporário na arena"));
+            actionLabel = card == null ? "Entrar no bingo" : "Voltar ao bingo";
+            phoneAction = () -> {
+                if (command(player.createCommandSourceStack(), "entrar") == 1) BingoPhone.close(player);
+            };
         }
+        var cells = new java.util.ArrayList<java.util.Map<String, String>>();
         for (int i = 0; i < size; i++) {
             var mission = config.missions().get(i);
             int count = card == null ? 0 : card[i];
@@ -257,10 +269,15 @@ final class BingoModule {
             };
             int slot = 9 + i / width * 9 + (9 - width) / 2 + i % width;
             String prefix = line ? "" + (char) ('A' + i / width) + (i % width + 1) + " • " : "";
-            menu.card(slot, done ? Items.LIME_DYE : icon == Items.AIR ? Items.IRON_PICKAXE : icon,
+            var shownIcon = done ? Items.LIME_DYE : icon == Items.AIR ? Items.IRON_PICKAXE : icon;
+            menu.card(slot, shownIcon,
                     prefix + mission.label(), null, Component.literal((done ? "§aConcluída" : "§eProgresso")
                             + " • " + count + "/" + mission.count()));
+            cells.add(java.util.Map.of("label", prefix + mission.label(), "value", count + "/" + mission.count(),
+                    "icon", BuiltInRegistries.ITEM.getKey(shownIcon).toString()));
         }
+        if (BingoPhone.open(player, width, status, rule, cells, actionLabel, phoneAction,
+                () -> current == round && current.end() > System.currentTimeMillis())) return;
         menu.open();
     }
 
