@@ -1,0 +1,19 @@
+# Cada jogador ganha uma vez por rodada. ALL ou LINE (cartela quadrada).
+durationMinutes: 60
+win: ALL
+missions:
+  - kind: CAPTURE_TYPE
+    target: water
+    count: 5
+    label: Capture 5 de Água
+  - kind: CAPTURE_SPECIES
+    target: cobblemon:pikachu
+    count: 1
+    label: Capture um Pikachu
+  - kind: MINE
+    target: minecraft:diamond_ore
+    count: 1
+    label: Minere um diamante
+onWin:
+  - give %player% minecraft:emerald 5
+  # - money give %player% 1000

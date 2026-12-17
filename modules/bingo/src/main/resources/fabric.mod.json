@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "bigbangeventos_bingo",
+  "version": "${version}",
+  "name": "BigBangEventos Bingo",
+  "description": "Bingo de captura e mineração em arena isolada.",
+  "license": "All Rights Reserved",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["br.com.bigbangcraft.eventos.bingo.BingoEntrypoint"],
+    "bigbangeventos:event_module": ["br.com.bigbangcraft.eventos.bingo.BingoEntrypoint"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": ">=0.116.13+1.21.1",
+    "bigbangeventos": ">=0.4.1-SNAPSHOT",
+    "cobblemon": "=1.8.4"
+  },
+  "breaks": {
+    "bigbangcobbleevents": ">=0.2.0 <0.3.3"
+  }
+}

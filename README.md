@@ -9,6 +9,7 @@ evento extensíveis via módulos Fabric separados.
 BigBangEventos/
 ├── src/                               # Core — motor de eventos
 ├── modules/parkour/                   # Módulo oficial Parkour (referência)
+├── modules/bingo/                     # Bingo Cobblemon com arena restaurável
 ├── docs/                              # Documentação do core e runtime
 ├── docs/module-sdk/                   # SDK para desenvolvimento de módulos
 ├── examples/event-module-template/    # Template copiável para novos módulos
@@ -43,6 +44,10 @@ ranking por tempo. Módulo de referência para desenvolvimento de novos
 eventos.
 
 Ver `modules/parkour/README.md` para detalhes.
+
+### Módulo Bingo
+
+Partidas de captura e mineração com cartela, kit temporário, arena regenerável e 30 modelos. O módulo requer Cobblemon 1.8.4. Consulte [operação e migração](modules/bingo/README.md).
 
 ## Compilar
 

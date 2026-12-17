@@ -34,6 +34,12 @@ public final class FabricPlayerService implements PlatformPlayerService {
     }
 
     @Override
+    public boolean hasTemporaryInventory(UUID playerId) {
+        return resolve(playerId).map(com.pedrodalben.bigbangeventos.fabric.arena.EventArena::inventoryLocked)
+                .orElse(false);
+    }
+
+    @Override
     public boolean isOnline(UUID playerId) {
         return resolve(playerId).isPresent();
     }

@@ -16,7 +16,7 @@ dependencies {
     mappings loom.layered { officialMojangMappings() }
     modImplementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
     modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
-    implementation "org.yaml:snakeyaml:${snakeyaml_version}"
+    include implementation("org.yaml:snakeyaml:${snakeyaml_version}")
     testImplementation "org.junit.jupiter:junit-jupiter:${junit_version}"
     // Development server only: keep module JARs separate while making runServer load them.
 }
@@ -42,9 +42,9 @@ tasks.register('syncDevModules') {
     dependsOn ':modules:parkour:remapJar', ':modules:treasure-hunt:remapJar', ':modules:gladiator:remapJar'
     doLast {
         copy {
-            from 'modules/parkour/build/libs/bigbangeventos-parkour-0.4.0-SNAPSHOT.jar'
-            from 'modules/treasure-hunt/build/libs/bigbangeventos-treasure-hunt-0.4.0-SNAPSHOT.jar'
-            from 'modules/gladiator/build/libs/bigbangeventos-gladiator-0.4.0-SNAPSHOT.jar'
+            from "modules/parkour/build/libs/bigbangeventos-parkour-${project.version}.jar"
+            from "modules/treasure-hunt/build/libs/bigbangeventos-treasure-hunt-${project.version}.jar"
+            from "modules/gladiator/build/libs/bigbangeventos-gladiator-${project.version}.jar"
             into 'run/mods'
         }
     }

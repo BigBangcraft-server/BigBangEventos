@@ -10,6 +10,7 @@ pluginManagement {
 rootProject.name = 'BigBangEventos'
 include 'modules:parkour'
 include 'modules:treasure-hunt'
+include 'modules:bingo'
 include 'modules:gladiator'
 include 'integrations:cobblemon'
 include 'integrations:fight-or-flight'

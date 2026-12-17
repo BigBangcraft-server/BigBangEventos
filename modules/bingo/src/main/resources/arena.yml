@@ -1,0 +1,16 @@
+# Configuração lida na abertura. "padrao" usa as missões de bingo.yml.
+defaultModel: padrao
+allowLegendaries: false
+targetPercent: 75
+spawnIntervalSeconds: 6
+nearbyLimit: 10
+ambient: [pidgey, rattata, caterpie, bidoof, sentret, zigzagoon]
+kit:
+  - {slot: 0, item: 'minecraft:iron_pickaxe', count: 1}
+  - {slot: 1, item: 'cobblemon:poke_ball', count: 30}
+  - {slot: 2, item: 'cobblemon:great_ball', count: 5}
+  - {slot: 3, item: 'minecraft:cooked_beef', count: 16}
+  - {slot: 36, item: 'minecraft:iron_boots', count: 1}
+  - {slot: 37, item: 'minecraft:iron_leggings', count: 1}
+  - {slot: 38, item: 'minecraft:iron_chestplate', count: 1}
+  - {slot: 39, item: 'minecraft:iron_helmet', count: 1}

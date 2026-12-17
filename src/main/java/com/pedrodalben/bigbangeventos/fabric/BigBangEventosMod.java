@@ -11,6 +11,7 @@ import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.minecraft.server.MinecraftServer;
 
 public final class BigBangEventosMod implements ModInitializer {
+    public static final org.slf4j.Logger LOGGER = org.slf4j.LoggerFactory.getLogger("BigBangEventos");
     private ModuleLoader moduleLoader;
 
     @Override
@@ -29,6 +30,7 @@ public final class BigBangEventosMod implements ModInitializer {
 
         CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
                 EventoCommand.register(dispatcher));
+        com.pedrodalben.bigbangeventos.fabric.arena.EventArena.registerCallbacks();
         FabricEvents.register();
         FabricCombatEvents.register();
     }

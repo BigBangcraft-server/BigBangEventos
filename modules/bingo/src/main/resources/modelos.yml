@@ -1,0 +1,150 @@
+mare:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:squirtle", count: 1, label: "Capture Squirtle"}
+  - {kind: CAPTURE_TYPE, target: water, count: 2, label: "Água • 2 capturas"}
+  - {kind: MINE, target: "minecraft:diamond_ore", count: 1, label: "Minere diamante • 1"}
+bosque:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:bulbasaur", count: 1, label: "Capture Bulbasaur"}
+  - {kind: CAPTURE_TYPE, target: grass, count: 3, label: "Planta • 3 capturas"}
+  - {kind: MINE, target: "minecraft:iron_ore", count: 2, label: "Minere ferro • 2"}
+tempestade:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:pikachu", count: 1, label: "Capture Pikachu"}
+  - {kind: CAPTURE_TYPE, target: electric, count: 4, label: "Elétrico • 4 capturas"}
+  - {kind: MINE, target: "minecraft:coal_ore", count: 3, label: "Minere carvão • 3"}
+vulcao:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:charmander", count: 1, label: "Capture Charmander"}
+  - {kind: CAPTURE_TYPE, target: fire, count: 5, label: "Fogo • 5 capturas"}
+  - {kind: MINE, target: "minecraft:copper_ore", count: 1, label: "Minere cobre • 1"}
+pradaria:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:eevee", count: 1, label: "Capture Eevee"}
+  - {kind: CAPTURE_TYPE, target: normal, count: 2, label: "Normal • 2 capturas"}
+  - {kind: MINE, target: "minecraft:gold_ore", count: 2, label: "Minere ouro • 2"}
+altitude:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:pidgey", count: 1, label: "Capture Pidgey"}
+  - {kind: CAPTURE_TYPE, target: flying, count: 3, label: "Voador • 3 capturas"}
+  - {kind: MINE, target: "minecraft:redstone_ore", count: 3, label: "Minere redstone • 3"}
+casulo:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:caterpie", count: 1, label: "Capture Caterpie"}
+  - {kind: CAPTURE_TYPE, target: bug, count: 4, label: "Inseto • 4 capturas"}
+  - {kind: MINE, target: "minecraft:lapis_ore", count: 1, label: "Minere lápis-lazúli • 1"}
+pedreira:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:geodude", count: 1, label: "Capture Geodude"}
+  - {kind: CAPTURE_TYPE, target: rock, count: 5, label: "Pedra • 5 capturas"}
+  - {kind: MINE, target: "minecraft:emerald_ore", count: 2, label: "Minere esmeralda • 2"}
+deserto:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:sandshrew", count: 1, label: "Capture Sandshrew"}
+  - {kind: CAPTURE_TYPE, target: ground, count: 2, label: "Terra • 2 capturas"}
+  - {kind: MINE, target: "minecraft:diamond_ore", count: 3, label: "Minere diamante • 3"}
+toxina:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:ekans", count: 1, label: "Capture Ekans"}
+  - {kind: CAPTURE_TYPE, target: poison, count: 3, label: "Veneno • 3 capturas"}
+  - {kind: MINE, target: "minecraft:iron_ore", count: 1, label: "Minere ferro • 1"}
+oraculo:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:abra", count: 1, label: "Capture Abra"}
+  - {kind: CAPTURE_TYPE, target: psychic, count: 4, label: "Psíquico • 4 capturas"}
+  - {kind: MINE, target: "minecraft:coal_ore", count: 2, label: "Minere carvão • 2"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:dratini", count: 1, label: "Capture Dratini"}
+luar:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:clefairy", count: 1, label: "Capture Clefairy"}
+  - {kind: CAPTURE_TYPE, target: fairy, count: 5, label: "Fada • 5 capturas"}
+  - {kind: MINE, target: "minecraft:copper_ore", count: 3, label: "Minere cobre • 3"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:psyduck", count: 1, label: "Capture Psyduck"}
+dojo:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:machop", count: 1, label: "Capture Machop"}
+  - {kind: CAPTURE_TYPE, target: fighting, count: 2, label: "Lutador • 2 capturas"}
+  - {kind: MINE, target: "minecraft:gold_ore", count: 1, label: "Minere ouro • 1"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:oddish", count: 1, label: "Capture Oddish"}
+nevasca:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:swinub", count: 1, label: "Capture Swinub"}
+  - {kind: CAPTURE_TYPE, target: ice, count: 3, label: "Gelo • 3 capturas"}
+  - {kind: MINE, target: "minecraft:redstone_ore", count: 2, label: "Minere redstone • 2"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:mareep", count: 1, label: "Capture Mareep"}
+assombro:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:gastly", count: 1, label: "Capture Gastly"}
+  - {kind: CAPTURE_TYPE, target: ghost, count: 4, label: "Fantasma • 4 capturas"}
+  - {kind: MINE, target: "minecraft:lapis_ore", count: 3, label: "Minere lápis-lazúli • 3"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:vulpix", count: 1, label: "Capture Vulpix"}
+eclipse:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:poochyena", count: 1, label: "Capture Poochyena"}
+  - {kind: CAPTURE_TYPE, target: dark, count: 5, label: "Sombrio • 5 capturas"}
+  - {kind: MINE, target: "minecraft:emerald_ore", count: 1, label: "Minere esmeralda • 1"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:bidoof", count: 1, label: "Capture Bidoof"}
+forja:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:magnemite", count: 1, label: "Capture Magnemite"}
+  - {kind: CAPTURE_TYPE, target: steel, count: 2, label: "Aço • 2 capturas"}
+  - {kind: MINE, target: "minecraft:diamond_ore", count: 2, label: "Minere diamante • 2"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:starly", count: 1, label: "Capture Starly"}
+dragoes:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:dratini", count: 1, label: "Capture Dratini"}
+  - {kind: CAPTURE_TYPE, target: dragon, count: 3, label: "Dragão • 3 capturas"}
+  - {kind: MINE, target: "minecraft:iron_ore", count: 3, label: "Minere ferro • 3"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:weedle", count: 1, label: "Capture Weedle"}
+recife:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:psyduck", count: 1, label: "Capture Psyduck"}
+  - {kind: CAPTURE_TYPE, target: water, count: 4, label: "Água • 4 capturas"}
+  - {kind: MINE, target: "minecraft:coal_ore", count: 1, label: "Minere carvão • 1"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:roggenrola", count: 1, label: "Capture Roggenrola"}
+pomar:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:oddish", count: 1, label: "Capture Oddish"}
+  - {kind: CAPTURE_TYPE, target: grass, count: 5, label: "Planta • 5 capturas"}
+  - {kind: MINE, target: "minecraft:copper_ore", count: 2, label: "Minere cobre • 2"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:diglett", count: 1, label: "Capture Diglett"}
+faisca:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:mareep", count: 1, label: "Capture Mareep"}
+  - {kind: CAPTURE_TYPE, target: electric, count: 2, label: "Elétrico • 2 capturas"}
+  - {kind: MINE, target: "minecraft:gold_ore", count: 3, label: "Minere ouro • 3"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:zubat", count: 1, label: "Capture Zubat"}
+  - {kind: MINE, target: "minecraft:emerald_ore", count: 2, label: "Minere esmeralda • 2"}
+brasa:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:vulpix", count: 1, label: "Capture Vulpix"}
+  - {kind: CAPTURE_TYPE, target: fire, count: 3, label: "Fogo • 3 capturas"}
+  - {kind: MINE, target: "minecraft:redstone_ore", count: 1, label: "Minere redstone • 1"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:drowzee", count: 1, label: "Capture Drowzee"}
+  - {kind: MINE, target: "minecraft:diamond_ore", count: 2, label: "Minere diamante • 2"}
+correria:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:bidoof", count: 1, label: "Capture Bidoof"}
+  - {kind: CAPTURE_TYPE, target: normal, count: 4, label: "Normal • 4 capturas"}
+  - {kind: MINE, target: "minecraft:lapis_ore", count: 2, label: "Minere lápis-lazúli • 2"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:jigglypuff", count: 1, label: "Capture Jigglypuff"}
+  - {kind: MINE, target: "minecraft:iron_ore", count: 2, label: "Minere ferro • 2"}
+ninho:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:starly", count: 1, label: "Capture Starly"}
+  - {kind: CAPTURE_TYPE, target: flying, count: 5, label: "Voador • 5 capturas"}
+  - {kind: MINE, target: "minecraft:emerald_ore", count: 3, label: "Minere esmeralda • 3"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:squirtle", count: 1, label: "Capture Squirtle"}
+  - {kind: MINE, target: "minecraft:coal_ore", count: 2, label: "Minere carvão • 2"}
+colmeia:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:weedle", count: 1, label: "Capture Weedle"}
+  - {kind: CAPTURE_TYPE, target: bug, count: 2, label: "Inseto • 2 capturas"}
+  - {kind: MINE, target: "minecraft:diamond_ore", count: 1, label: "Minere diamante • 1"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:bulbasaur", count: 1, label: "Capture Bulbasaur"}
+  - {kind: MINE, target: "minecraft:copper_ore", count: 2, label: "Minere cobre • 2"}
+geodo:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:roggenrola", count: 1, label: "Capture Roggenrola"}
+  - {kind: CAPTURE_TYPE, target: rock, count: 3, label: "Pedra • 3 capturas"}
+  - {kind: MINE, target: "minecraft:iron_ore", count: 2, label: "Minere ferro • 2"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:pikachu", count: 1, label: "Capture Pikachu"}
+  - {kind: MINE, target: "minecraft:gold_ore", count: 2, label: "Minere ouro • 2"}
+duna:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:diglett", count: 1, label: "Capture Diglett"}
+  - {kind: CAPTURE_TYPE, target: ground, count: 4, label: "Terra • 4 capturas"}
+  - {kind: MINE, target: "minecraft:coal_ore", count: 3, label: "Minere carvão • 3"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:charmander", count: 1, label: "Capture Charmander"}
+  - {kind: MINE, target: "minecraft:redstone_ore", count: 2, label: "Minere redstone • 2"}
+pantano:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:zubat", count: 1, label: "Capture Zubat"}
+  - {kind: CAPTURE_TYPE, target: poison, count: 5, label: "Veneno • 5 capturas"}
+  - {kind: MINE, target: "minecraft:copper_ore", count: 1, label: "Minere cobre • 1"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:eevee", count: 1, label: "Capture Eevee"}
+  - {kind: MINE, target: "minecraft:lapis_ore", count: 2, label: "Minere lápis-lazúli • 2"}
+sonho:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:drowzee", count: 1, label: "Capture Drowzee"}
+  - {kind: CAPTURE_TYPE, target: psychic, count: 2, label: "Psíquico • 2 capturas"}
+  - {kind: MINE, target: "minecraft:gold_ore", count: 2, label: "Minere ouro • 2"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:pidgey", count: 1, label: "Capture Pidgey"}
+  - {kind: MINE, target: "minecraft:emerald_ore", count: 2, label: "Minere esmeralda • 2"}
+encanto:
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:jigglypuff", count: 1, label: "Capture Jigglypuff"}
+  - {kind: CAPTURE_TYPE, target: fairy, count: 3, label: "Fada • 3 capturas"}
+  - {kind: MINE, target: "minecraft:redstone_ore", count: 3, label: "Minere redstone • 3"}
+  - {kind: CAPTURE_SPECIES, target: "cobblemon:caterpie", count: 1, label: "Capture Caterpie"}
+  - {kind: MINE, target: "minecraft:diamond_ore", count: 2, label: "Minere diamante • 2"}

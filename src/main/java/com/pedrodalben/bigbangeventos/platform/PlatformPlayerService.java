@@ -7,6 +7,7 @@ import java.util.UUID;
 public interface PlatformPlayerService {
     Optional<UUID> findOnlineUuidByName(String playerName);
     boolean isOnline(UUID playerId);
+    default boolean hasTemporaryInventory(UUID playerId) { return false; }
     OperationResult sendMessage(UUID playerId, String message);
     OperationResult sendTitle(UUID playerId, String title, String subtitle);
     OperationResult sendActionBar(UUID playerId, String message);

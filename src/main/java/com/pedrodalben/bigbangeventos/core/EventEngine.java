@@ -226,6 +226,9 @@ public final class EventEngine {
     }
 
     public synchronized OperationResult join(String id, UUID player, String name, boolean forced, boolean allowed) {
+        if (players.hasTemporaryInventory(player))
+            return OperationResult.fail("inventory_locked", "Saia da arena e restaure o inventário antes de entrar.");
+
         EventDefinition d = definition(id).orElse(null);
         EventSession s = active.get(id);
         if (d == null || s == null) return OperationResult.fail("not_open", "Evento não está aberto");

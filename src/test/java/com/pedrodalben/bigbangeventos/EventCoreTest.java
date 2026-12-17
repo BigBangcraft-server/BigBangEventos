@@ -48,6 +48,24 @@ class EventCoreTest {
         assertTrue(e.leave(p, "test").success());
     }
 
+    @Test void joinRejectsAnInventoryAlreadyOwnedByAnArena() {
+        var players = new StubPlayerService();
+        UUID player = UUID.randomUUID();
+        players.temporaryInventory.add(player);
+        EventEngine engine = engine(players);
+        assertTrue(engine.create("test", "generic", "cobbleverse").success());
+        var definition = engine.definition("test").orElseThrow();
+        definition.location(LocationName.LOBBY, location());
+        definition.location(LocationName.ENTRANCE, location());
+        definition.location(LocationName.EXIT, location());
+        engine.save(definition);
+        assertTrue(engine.open("test", null).success());
+        assertEquals("inventory_locked", engine.join("test", player, "player", true, true).code());
+        assertNull(engine.snapshots().findPendingForPlayer(player));
+        players.temporaryInventory.clear();
+        assertTrue(engine.join("test", player, "player", false, true).success());
+    }
+
     @Test void joinWhenFullFails() {
         EventEngine e = engine();
         assertTrue(e.create("full", "generic", "cobbleverse").success());
@@ -317,10 +335,12 @@ class EventCoreTest {
     }
 
     // --- Helpers ---
-    private static EventEngine engine() {
+    private static EventEngine engine() { return engine(new StubPlayerService()); }
+
+    private static EventEngine engine(StubPlayerService players) {
         return new EventEngine(new MemoryStorage(), Clock.systemUTC(),
                 new StubSnapshotGateway(new HashMap<>(), new HashMap<>(), ""),
-                new StubTeleportService(), new StubPlayerService(), new StubScheduler());
+                new StubTeleportService(), players, new StubScheduler());
     }
 
     private static EventLocation location() {
@@ -353,6 +373,8 @@ class EventCoreTest {
     }
 
     private static final class StubPlayerService implements PlatformPlayerService {
+        private final Set<UUID> temporaryInventory = new HashSet<>();
+        public boolean hasTemporaryInventory(UUID id) { return temporaryInventory.contains(id); }
         public Optional<UUID> findOnlineUuidByName(String name) { return Optional.empty(); }
         public boolean isOnline(UUID playerId) { return true; } // ponytail: always online in tests
         public OperationResult sendMessage(UUID id, String msg) { return OperationResult.ok("ok"); }

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.pedrodalben.bigbangeventos.fabric.arena.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ArenaEntityMixin", "ArenaPacketGuard", "ItemPickupMixin", "PlayerGuardMixin", "PlayerListAccess"],
+  "injectors": {"defaultRequire": 1}
+}
